@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Voice over talent profile illustration</title>
+  <desc id="desc">Pastel studio illustration with microphone and headphones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd1e1"/>
+      <stop offset="1" stop-color="#cce0ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff6b9e"/>
+      <stop offset="1" stop-color="#4a90e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="42" fill="url(#bg)"/>
+  <circle cx="626" cy="132" r="84" fill="#ffffff" opacity=".42"/>
+  <circle cx="154" cy="650" r="118" fill="#ffffff" opacity=".38"/>
+  <rect x="156" y="490" width="488" height="90" rx="45" fill="#ffffff" opacity=".92"/>
+  <rect x="222" y="562" width="356" height="42" rx="21" fill="#2c3e50" opacity=".16"/>
+  <circle cx="400" cy="306" r="128" fill="#fff7fb"/>
+  <path d="M289 309c0-91 50-158 111-158s111 67 111 158v78h-56v-78c0-58-23-96-55-96s-55 38-55 96v78h-56v-78z" fill="#2c3e50"/>
+  <rect x="244" y="312" width="70" height="118" rx="35" fill="url(#accent)"/>
+  <rect x="486" y="312" width="70" height="118" rx="35" fill="url(#accent)"/>
+  <rect x="352" y="292" width="96" height="196" rx="48" fill="#ffffff"/>
+  <rect x="376" y="246" width="48" height="224" rx="24" fill="url(#accent)"/>
+  <path d="M336 490h128v42c0 35-29 64-64 64s-64-29-64-64v-42z" fill="#2c3e50"/>
+  <path d="M258 238c46-81 118-116 213-85" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".72"/>
+  <path d="M536 240c34 34 55 79 61 134" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".72"/>
+</svg>
+

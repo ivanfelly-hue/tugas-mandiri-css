@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Company profile narration</title>
+  <desc id="desc">Pastel company profile narration illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff2f7"/>
+      <stop offset="1" stop-color="#cce0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="32" fill="url(#bg)"/>
+  <rect x="124" y="116" width="712" height="368" rx="32" fill="#ffffff" opacity=".9"/>
+  <rect x="184" y="176" width="260" height="220" rx="18" fill="#cce0ff"/>
+  <path d="M230 352l72-84 58 58 42-50 74 76" fill="none" stroke="#4a90e2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="386" cy="230" r="32" fill="#ff6b9e"/>
+  <rect x="520" y="184" width="238" height="38" rx="19" fill="#ff6b9e"/>
+  <rect x="520" y="260" width="276" height="24" rx="12" fill="#2c3e50" opacity=".18"/>
+  <rect x="520" y="310" width="226" height="24" rx="12" fill="#2c3e50" opacity=".14"/>
+  <rect x="520" y="360" width="258" height="24" rx="12" fill="#2c3e50" opacity=".14"/>
+</svg>
+

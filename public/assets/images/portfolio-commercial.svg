@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Commercial voice over</title>
+  <desc id="desc">Pastel microphone and advertising card illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd1e1"/>
+      <stop offset="1" stop-color="#cce0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="32" fill="url(#bg)"/>
+  <rect x="118" y="126" width="724" height="348" rx="28" fill="#ffffff" opacity=".88"/>
+  <rect x="178" y="184" width="280" height="62" rx="31" fill="#ff6b9e" opacity=".78"/>
+  <rect x="178" y="276" width="230" height="28" rx="14" fill="#2c3e50" opacity=".18"/>
+  <rect x="178" y="326" width="310" height="28" rx="14" fill="#2c3e50" opacity=".14"/>
+  <path d="M672 198v168" stroke="#2c3e50" stroke-width="34" stroke-linecap="round"/>
+  <rect x="610" y="174" width="124" height="214" rx="62" fill="#4a90e2"/>
+  <path d="M568 330c0 58 47 104 104 104s104-46 104-104" fill="none" stroke="#2c3e50" stroke-width="24" stroke-linecap="round"/>
+  <path d="M672 434v54" stroke="#2c3e50" stroke-width="24" stroke-linecap="round"/>
+</svg>
+
